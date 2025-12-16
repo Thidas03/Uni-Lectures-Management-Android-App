@@ -1,0 +1,73 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Your main content fragment container -->
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/custom_navbar" />
+
+    <!-- Custom Bottom Navigation Bar -->
+    <RelativeLayout
+        android:id="@+id/custom_navbar"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/bg_nav_bar"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp">
+
+        <!-- Floating Home Button Background (Pink circle) -->
+        <View
+            android:id="@+id/floatingHomeBackground"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/bg_floating_home"
+            android:clipToOutline="true" />
+
+        <!-- Floating Home Icon -->
+        <ImageView
+            android:id="@+id/floatingHomeIcon"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@drawable/home_icon"
+            android:layout_centerHorizontal="true"
+            android:layout_alignTop="@id/floatingHomeBackground"
+            android:layout_marginTop="22dp"
+            android:elevation="10dp"
+            android:translationZ="10dp"
+            app:tint="@color/black" />
+
+        <!-- Timetable Icon -->
+        <ImageButton
+            android:id="@+id/iconTimetable"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/calender_icon"
+            android:layout_centerVertical="true"
+            android:layout_toStartOf="@id/floatingHomeBackground"
+            android:layout_marginEnd="48dp"
+            app:tint="@color/black" />
+
+        <!-- Profile Icon -->
+        <ImageButton
+            android:id="@+id/iconProfile"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/profile_icon"
+            android:layout_centerVertical="true"
+            android:layout_toEndOf="@id/floatingHomeBackground"
+            android:layout_marginStart="48dp"
+            app:tint="@color/black" />
+
+    </RelativeLayout>
+
+</RelativeLayout>

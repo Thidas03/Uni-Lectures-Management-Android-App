@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#C7F7FF</color><!-- Primary color (60%) - background  -->
+    <color name="colorSecondary">#149EB6</color><!-- Secondary color (30%) -->
+    <color name="black">#000000</color><!-- Accent color (10%) -->
+
+    <!-- Other colors -->
+    <color name="colorAccent">#89DDCC</color>
+    <color name="white">#FFFFFF</color>
+</resources>
